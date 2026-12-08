@@ -105,10 +105,7 @@
 (defun foreign-http-client-talk (kind url &key stream)
   (let* ((cmd (http-client-command kind url :stream stream)))
     (multiple-value-bind (out err)
-        (uiop:run-program cmd
-                          :output :string
-                          :error-output :string
-                          :ignore-error-status t)
+        (ph:run-peer cmd)
       (let ((parsed (loop for line in (uiop:split-string out :separator '(#\newline))
                           for rec = (parse-json-line line)
                           when rec collect rec)))
