@@ -1,5 +1,5 @@
 (defsystem "a2a-parity"
-  :version "0.1.1"
+  :version "0.1.2"
   :description "Interop canary: a2a-protocol vs official Python/Node A2A SDKs"
   :author "egao1980"
   :license "MIT"
@@ -13,8 +13,8 @@
                "event-protocol"
                "http-server-protocol"
                "http-server-backend-hunchentoot"
+               (:version "parity-harness" "0.1.0")
                "uiop"
-               "usocket"
                "rove")
   :properties (:cl-repo (:ci (:with ("dissect"))))
   :serial t
