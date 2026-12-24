@@ -15,7 +15,7 @@
                "http-server-backend-hunchentoot"
                (:version "parity-harness" "0.1.0")
                "uiop"
-               "rove")
+               (:version "rove" "0.15.1"))
   :properties (:cl-repo (:ci (:with ("dissect"))))
   :serial t
   :pathname "src"
@@ -27,7 +27,7 @@
   :in-order-to ((test-op (test-op "a2a-parity/tests"))))
 
 (defsystem "a2a-parity/tests"
-  :depends-on ("a2a-parity" "rove")
+  :depends-on ("a2a-parity" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
