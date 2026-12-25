@@ -1,10 +1,10 @@
 (defsystem "a2a-parity"
-  :version "0.1.2"
+  :version "0.1.3"
   :description "Interop canary: a2a-protocol vs official Python/Node A2A SDKs"
   :author "Nikolai Matiushev"
   :license "MIT"
-  :depends-on ((:version "a2a-protocol" "0.2.0")
-               (:version "a2a-backend-jsonrpc" "0.2.1")
+  :depends-on ((:version "a2a-protocol" "0.8.0")
+               (:version "a2a-backend-jsonrpc" "0.3.2")
                "rpc-protocol" "rpc-protocol-json"
                "rpc-backend-inprocess"
                "http-protocol"
